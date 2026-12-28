@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+*.egg-info/
+
+# Секреты и логи
+.env
+*.log
+
+# Данные и артефакты (слишком большие для git)
+data/raw/
+data/processed/*
+!data/processed/corpus/
+outputs/
+checkpoints/
+qdrant_storage/
+qdrant_debug/
+
+# Веса моделей
+*.bin
+*.safetensors
+*.pt
+*.ckpt
+
+# OS
+.DS_Store
+Thumbs.db
